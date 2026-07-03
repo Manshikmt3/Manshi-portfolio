@@ -191,7 +191,7 @@ export const projects: Project[] = [
 ],
     image: "/portfolio.png",
     liveUrl: "https://manshi-portfolio-six.vercel.app/",
-    githubUrl: "https://github.com/Manshikmt3/manshi-portfolio"
+    githubUrl: "https://github.com/Manshikmt3/Manshi-portfolio"
   },
   {
     id: 3,
