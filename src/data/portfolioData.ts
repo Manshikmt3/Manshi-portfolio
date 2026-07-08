@@ -205,7 +205,7 @@ export const projects: Project[] = [
       "Created interactive high-fidelity prototypes with intuitive navigation and smooth user flows.",
       "Focused on accessibility, spacing, and modern dashboard design principles to deliver a professional user experience."
     ],
-    image: "./blinkit-admin.png",
+    image: "./blinkit.webp",
     liveUrl: "https://www.figma.com/community",
     githubUrl: "https://github.com/Manshikmt3",
     figmaUrl: "https://www.figma.com/proto/LrxCQmzo2gNEX4HH6Xdljq/manshi-kumawat?node-id=355-100&viewport=-29%2C-2760%2C0.79&t=MeLwTlTfzUVdSaMI-1&scaling=contain&content-scaling=fixed&page-id=37%3A4"
@@ -221,7 +221,7 @@ export const projects: Project[] = [
       "Created a reusable design system using Auto Layout, components, typography styles, color tokens, and interactive UI elements to maintain consistency across the website.",
       "Built high-fidelity responsive prototypes with intuitive navigation, clear call-to-action sections, and modern healthcare-focused user experience principles." 
     ],
-    image: "./dentalcare.png",
+    image: "./Dental.png",
     liveUrl: "https://www.figma.com/community",
     githubUrl: "https://github.com/Manshikmt3",
     figmaUrl: "https://www.figma.com/proto/LrxCQmzo2gNEX4HH6Xdljq/manshi-kumawat?page-id=162%3A2&node-id=493-12&viewport=151%2C-1073%2C0.66&t=n8SWKaAVMoprKMxg-1&scaling=min-zoom&content-scaling=fixed"
