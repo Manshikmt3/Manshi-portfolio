@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { useLenis } from './hooks/useLenis';
 import Navbar from './components/Navbar';
-import CursorGlow from './components/CursorGlow';
 import AnimatedBackground from './components/AnimatedBackground';
 import Hero from './sections/Hero';
 import About from './sections/About';
@@ -126,9 +125,6 @@ export const App: React.FC = () => {
             style={{ scaleX }}
             className="fixed top-0 left-0 right-0 h-[3px] bg-primary origin-left z-50"
           />
-
-          {/* Interactive Mouse Glow Follower */}
-          <CursorGlow />
 
           {/* Dotted grid + blurry gradient bubbles */}
           <AnimatedBackground />
