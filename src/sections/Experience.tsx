@@ -127,7 +127,7 @@ export const Experience: React.FC = () => {
                   data-side={side}
                 >
                   {/* Left Side (Desktop) */}
-                  <div className={`w-full md:w-[45%] order-2 md:order-1 ${isEven ? 'md:text-right text-left' : 'md:opacity-0 pointer-events-none hidden md:block'}`}>
+                  <div className={`w-full md:w-[45%] order-2 md:order-1 ${isEven ? 'hidden md:block md:text-right' : 'md:opacity-0 pointer-events-none hidden md:block'}`}>
                     {!isEven && <div className="h-4" />}
                     {isEven && (
                       <div className="timeline-content-card glass-card p-6 md:p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-primary transition-all duration-300">
