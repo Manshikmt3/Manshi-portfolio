@@ -8,6 +8,7 @@ import About from './sections/About';
 import Skills from './sections/Skills';
 import Projects from './sections/Projects';
 import Experience from './sections/Experience';
+import Certifications from './sections/Certifications';
 import Education from './sections/Education';
 import Achievements from './sections/Achievements';
 import Leadership from './sections/Leadership';
@@ -139,6 +140,7 @@ export const App: React.FC = () => {
             <Skills />
             <Experience />
             <Projects />
+            <Certifications />
             <Education />
             <Achievements />
             <Leadership />

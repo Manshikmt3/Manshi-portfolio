@@ -183,7 +183,7 @@ export const Hero: React.FC = () => {
 
             <div className="absolute inset-8 rounded-full overflow-hidden border-2 border-white dark:border-zinc-900 shadow-2xl bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center">
                 <img 
-                src="/profile.jpg" 
+                src="/myPhoto.png" 
                 alt="Manshi - Frontend Developer"
                 className="w-full h-full object-cover object-top transition-all duration-700"
               />

@@ -85,7 +85,7 @@ npm run lint
 manshi-port/
 ├── public/
 │   ├── favicon.svg
-│   ├── profile.jpg
+│   ├── myPhoto.png
 │   ├── home.png
 │   └── portfolio.png
 ├── src/

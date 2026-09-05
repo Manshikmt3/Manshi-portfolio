@@ -40,6 +40,17 @@ export interface EducationItem {
   grade: string;
 }
 
+export interface CertificationItem {
+  id: number;
+  title: string;
+  issuer: string;
+  status: string;
+  expectedCompletion?: string;
+  description: string[];
+  skills: string[];
+  iconName?: string;
+}
+
 export interface AchievementItem {
   id: number;
   title: string;
@@ -51,7 +62,7 @@ export const personalInfo = {
   name: "MANSHI KUMAWAT",
   title: "Frontend Developer & UI/UX Designer",
   summary: "Frontend Developer and B.Tech Computer Science graduate with hands-on experience building responsive, scalable, and user-focused web applications using React, Next.js, TypeScript, HTML, CSS, and JavaScript. Skilled in UI development, API integration, performance optimization, and responsive design, with a strong focus on delivering seamless user experiences.",
-  resumeUrl: "https://drive.google.com/uc?export=download&id=13MDyCYjmbYd-9XmDILL29bNIjMOyBkgU",
+  resumeUrl: "https://drive.google.com/file/d/1o4k6lVlsfcu9y0jRgLIiA2edme454JGB/view?usp=sharing",
   email: "manshikumawat13@gmail.com",
   phone: "+91 9887188479",
   location: "Jaipur, Rajasthan",
@@ -275,5 +286,27 @@ export const achievementsList: AchievementItem[] = [
     title: "Conference Volunteer & Coordinator",
     description: "Volunteer at RAM Conference 2024 and National Conference on Industrial Minerals and Ceramics 2025.",
     category: "Volunteer"
+  }
+];
+
+export const certificationsList: CertificationItem[] = [
+  {
+    id: 1,
+    title: "Advanced Certificate Course (ACC) in High Performance Computing (HPC)",
+    issuer: "CDAC, Mumbai (Juhu)",
+    status: "In Progress",
+    expectedCompletion: "Expected Completion: December 2026",
+    description: [
+      "Pursuing specialized training in Linux system administration, computer networking fundamentals, and HPC infrastructure concepts.",
+      "Gaining hands-on exposure to shell scripting, network protocols, and system-level configuration in a high-performance computing environment."
+    ],
+    skills: [
+      "Linux System Administration",
+      "Shell Scripting",
+      "Computer Networking",
+      "HPC Infrastructure",
+      "System-Level Configuration"
+    ],
+    iconName: "FiCpu"
   }
 ];

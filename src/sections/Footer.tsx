@@ -17,6 +17,7 @@ export const Footer: React.FC = () => {
     { name: 'Skills', id: 'skills' },
     { name: 'Experience', id: 'experience' },
     { name: 'Projects', id: 'projects' },
+    { name: 'Certifications', id: 'certifications' },
     { name: 'Education', id: 'education' },
     { name: 'Achievements', id: 'achievements' },
     { name: 'Leadership', id: 'leadership' },
