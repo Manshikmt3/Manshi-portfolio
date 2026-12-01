@@ -201,24 +201,9 @@ export const projects: Project[] = [
     liveUrl: "https://bugmaffia.vercel.app/",
     githubUrl: "https://github.com/Manshikmt3/BugMaffia" 
 },
+  
   {
     id: 3,
-    title:"Personal Portfolio — Modern React Portfolio",
-    description:  "A premium developer portfolio built with React, Tailwind CSS, Framer Motion, and GSAP to showcase my frontend development journey, UI/UX designs, professional experience, and featured projects through immersive animations and modern interactions.",
-    category: "Frontend",
-    tags: ["React.js", "JavaScript", "CSS3", "Framer Motion", "GSAP", "Responsive Design",
-  "UI/UX"],
-    features: [
-       "Built an interactive portfolio with advanced GSAP and Framer Motion animations, smooth scrolling, and engaging micro-interactions.",
-       "Highlighted projects, internships, technical skills, achievements, and Figma UI designs through a clean, responsive, and accessible interface.",
-       "Implemented reusable React components, responsive layouts, and performance optimization to deliver a fast, scalable, and production-ready web experience."
-],
-    image: "/portfolio.png",
-    liveUrl: "https://manshi-portfolio-six.vercel.app/",
-    githubUrl: "https://github.com/Manshikmt3/Manshi-portfolio"
-  },
-  {
-    id: 4,
     title: "Blinkit Admin Dashboard — UI/UX Design",
     description: "Designed a modern admin dashboard for a Blinkit-inspired grocery delivery platform in Figma, focusing on usability, visual hierarchy, and efficient data management. Created a clean and scalable interface for monitoring business analytics, managing orders, tracking inventory, and overseeing customer activity.",
     category: "UI/UX",
@@ -235,7 +220,7 @@ export const projects: Project[] = [
     figmaUrl: "https://www.figma.com/proto/LrxCQmzo2gNEX4HH6Xdljq/manshi-kumawat?node-id=355-100&viewport=-29%2C-2760%2C0.79&t=MeLwTlTfzUVdSaMI-1&scaling=contain&content-scaling=fixed&page-id=37%3A4"
   },
   {
-    id: 5,
+    id: 4,
     title: "DentalCare — Dental Clinic Website UI Design",
     description: "A modern and user-friendly dental clinic website designed in Figma, focused on creating a seamless patient experience through intuitive navigation, clean layouts, and accessible healthcare-focused interfaces.",
     category: "UI/UX",
@@ -285,7 +270,7 @@ export const achievementsList: AchievementItem[] = [
   {
     id: 3,
     title: "Google Student Ambassador 2025",
-    description: "Campus Ambassador representing Google Developer Group (GDG) at Gurugram University.",
+    description: "Selected as a Google Student Ambassador 2025, representing Google within the student community. The role strengthened my communication, leadership and community-building skills.",
     category: "Ambassador"
   },
   {

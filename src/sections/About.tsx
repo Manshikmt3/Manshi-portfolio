@@ -120,7 +120,8 @@ export const About: React.FC = () => {
     { value: 8.72, suffix: "/10", label: "B.Tech CGPA", decimals: 2 },
     { value: 96.8, suffix: "%", label: "Senior Secondary", decimals: 1 },
     { value: 2, suffix: "", label: "Completed Internships" },
-    { value: 1, suffix: "", label: "Smart Finance App Build" }
+    { value: 2, suffix: "", label: "Full Stack Projects Deployed" },
+    { value: 2, suffix: "", label: "UI/UX Projects" }
   ];
 
   return (
