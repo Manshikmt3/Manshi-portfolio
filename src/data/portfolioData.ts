@@ -188,8 +188,24 @@ export const projects: Project[] = [
     liveUrl: "https://pocket-ai-pink.vercel.app/",
     githubUrl: "https://github.com/Manshikmt3/POCKET-AI"
   },
-  {
+  
+    {
     id: 2,
+    title: "BugMaffia — Code Review & Analysis Platform",
+    description: "A code intelligence tool that reviews source code to surface bugs, optimization issues, and readability improvements.",
+    category: "Full Stack",
+    tags: ["Next.js", "Tailwind CSS", "Vercel"], 
+    features: [
+      "Built a code review workflow that identifies bugs, optimization opportunities, and readability improvements with server-side API integration.",
+      "Designed a dashboard tracking total reviews, successful reviews (quality score of 8 or higher), critical issues, and average code quality.",
+      "Organized the platform into dedicated modules for code review, code explanation, library analysis, and session-based review history."
+    ],
+    image: "/bugmaffia.png", 
+    liveUrl: "https://bugmaffia.vercel.app/",
+    githubUrl: "https://github.com/Manshikmt3/BugMaffia" 
+},
+  {
+    id: 3,
     title:"Personal Portfolio — Modern React Portfolio",
     description:  "A premium developer portfolio built with React, Tailwind CSS, Framer Motion, and GSAP to showcase my frontend development journey, UI/UX designs, professional experience, and featured projects through immersive animations and modern interactions.",
     category: "Frontend",
@@ -205,7 +221,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Manshikmt3/Manshi-portfolio"
   },
   {
-    id: 3,
+    id: 4,
     title: "Blinkit Admin Dashboard — UI/UX Design",
     description: "Designed a modern admin dashboard for a Blinkit-inspired grocery delivery platform in Figma, focusing on usability, visual hierarchy, and efficient data management. Created a clean and scalable interface for monitoring business analytics, managing orders, tracking inventory, and overseeing customer activity.",
     category: "UI/UX",
@@ -222,7 +238,7 @@ export const projects: Project[] = [
     figmaUrl: "https://www.figma.com/proto/LrxCQmzo2gNEX4HH6Xdljq/manshi-kumawat?node-id=355-100&viewport=-29%2C-2760%2C0.79&t=MeLwTlTfzUVdSaMI-1&scaling=contain&content-scaling=fixed&page-id=37%3A4"
   },
   {
-    id: 4,
+    id: 5,
     title: "DentalCare — Dental Clinic Website UI Design",
     description: "A modern and user-friendly dental clinic website designed in Figma, focused on creating a seamless patient experience through intuitive navigation, clean layouts, and accessible healthcare-focused interfaces.",
     category: "UI/UX",
