@@ -69,7 +69,7 @@ export const personalInfo = {
   socials: {
     github: "https://github.com/Manshikmt3",
     linkedin: "https://www.linkedin.com/in/manshi-kumawat-90b92130a/",
-    portfolio: "https://manshikumawat.dev"
+   
   }
 };
 
@@ -79,7 +79,6 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "React.js", level: 95, iconName: "SiReact" },
       { name: "Next.js", level: 90, iconName: "SiNextdotjs" },
-      { name: "Angular", level: 80, iconName: "SiAngular" },
       { name: "Tailwind CSS", level: 95, iconName: "SiTailwindcss" },
       { name: "Bootstrap", level: 85, iconName: "SiBootstrap" },
       { name: "HTML5", level: 95, iconName: "SiHtml5" },
@@ -106,7 +105,6 @@ export const skillCategories: SkillCategory[] = [
     category: "Database",
     skills: [
       { name: "Supabase", level: 85, iconName: "SiSupabase" },
-      { name: "Prisma ORM", level: 85, iconName: "SiPrisma" }
     ]
   },
   {
@@ -127,7 +125,6 @@ export const skillCategories: SkillCategory[] = [
       { name: "Git", level: 90, iconName: "SiGit" },
       { name: "GitHub", level: 95, iconName: "SiGithub" },
       { name: "Clerk", level: 85, iconName: "SiClerk" },
-      { name: "JWT", level: 80, iconName: "SiJsonwebtokens" },
       { name: "Chrome DevTools", level: 90, iconName: "SiGooglechrome" },
       { name: "UI Testing", level: 85, iconName: "FiCheckSquare" },
       { name: "Debugging", level: 90, iconName: "FiAlertTriangle" }
